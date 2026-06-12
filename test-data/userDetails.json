@@ -1,0 +1,12 @@
+{
+  "validUser": {
+    "firstName": "Rahul",
+    "lastName": "Sharma",
+    "postalCode": "400001"
+  },
+  "invalidUser": {
+    "firstName": "",
+    "lastName": "",
+    "postalCode": ""
+  }
+}
